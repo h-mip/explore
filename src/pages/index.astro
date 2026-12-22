@@ -4,6 +4,7 @@ import HomeHero from "../components/home/HomeHero.astro";
 import HeadlineFindings from "../components/home/HeadlineFindings.astro";
 import ExploreTeasers from "../components/home/ExploreTeasers.astro";
 import PublicAction from "../components/home/PublicAction.astro";
+import NowcastTeaser from "../components/home/NowcastTeaser.astro";
 import { siteSettings } from "../data/siteSettings";
 ---
 
@@ -12,6 +13,7 @@ import { siteSettings } from "../data/siteSettings";
     <HomeHero locale="ca" />
     {siteSettings.publishSurveyResults && <HeadlineFindings locale="ca" />}
     {siteSettings.publishSurveyResults && <ExploreTeasers locale="ca" />}
+    <NowcastTeaser locale="ca" />
     <PublicAction locale="ca" />
   </div>
 </BaseLayout>
